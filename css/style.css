@@ -1,0 +1,333 @@
+/* Research Brief Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #1a5490;
+    --secondary-color: #2d7aad;
+    --accent-color: #3498db;
+    --dark-bg: #0f1419;
+    --light-bg: #f8f9fa;
+    --text-dark: #1a1a1a;
+    --text-light: #555555;
+    --border-color: #e0e0e0;
+    --citation-bg: #f5f8fb;
+    --doi-color: #3498db;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    background: #ffffff;
+    color: var(--text-dark);
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--white);
+    padding: 60px 40px;
+    text-align: center;
+    border-bottom: 4px solid var(--accent-color);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.header-content h2 {
+    font-size: 1.6em;
+    font-weight: 400;
+    margin-bottom: 20px;
+    opacity: 0.95;
+    line-height: 1.4;
+}
+
+.metadata {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.badge-secondary {
+    background: rgba(52, 152, 219, 0.3);
+}
+
+.date {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95em;
+    font-weight: 500;
+}
+
+/* Main Content */
+.main {
+    padding: 50px 40px;
+}
+
+.section {
+    margin-bottom: 45px;
+}
+
+.section h3 {
+    font-size: 1.4em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent-color);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section h3 i {
+    font-size: 1.2em;
+    color: var(--accent-color);
+}
+
+.section p {
+    color: var(--text-light);
+    margin-bottom: 15px;
+    text-align: justify;
+    line-height: 1.9;
+}
+
+/* Research Areas */
+.research-area {
+    background: var(--citation-bg);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--accent-color);
+    border-radius: 4px;
+}
+
+.research-area h4 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.research-area p {
+    font-size: 0.95em;
+    margin-bottom: 0;
+}
+
+/* Citations Section */
+.citations-section {
+    margin-top: 60px;
+}
+
+.section-intro {
+    font-style: italic;
+    color: var(--text-light);
+    margin-bottom: 25px;
+}
+
+.citations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.citation-item {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 20px;
+    padding: 20px;
+    background: var(--citation-bg);
+    border-left: 3px solid var(--accent-color);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.citation-item:hover {
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.15);
+    transform: translateX(5px);
+}
+
+.citation-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--accent-color);
+    color: var(--white);
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 1.1em;
+    flex-shrink: 0;
+}
+
+.citation-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.citation-title {
+    font-weight: 600;
+    color: var(--text-dark);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.citation-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.doi {
+    font-size: 0.9em;
+    color: var(--text-light);
+}
+
+.doi a {
+    color: var(--doi-color);
+    text-decoration: none;
+    font-weight: 600;
+    word-break: break-all;
+}
+
+.doi a:hover {
+    text-decoration: underline;
+}
+
+/* Methodology Section */
+.methodology-section ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.methodology-section li {
+    margin-bottom: 12px;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+.methodology-section strong {
+    color: var(--primary-color);
+}
+
+/* Footer */
+.footer {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 30px 40px;
+    text-align: center;
+    border-top: 4px solid var(--accent-color);
+    margin-top: 50px;
+}
+
+.footer-content p {
+    margin: 8px 0;
+    opacity: 0.9;
+}
+
+.footer-content a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-content a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-content h1 {
+        font-size: 2em;
+    }
+
+    .header-content h2 {
+        font-size: 1.3em;
+    }
+
+    .main {
+        padding: 30px 20px;
+    }
+
+    .section h3 {
+        font-size: 1.2em;
+    }
+
+    .citation-item {
+        grid-template-columns: 35px 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .header {
+        padding: 40px 20px;
+    }
+
+    .footer {
+        padding: 20px;
+    }
+
+    .metadata {
+        gap: 10px;
+    }
+
+    .badge {
+        padding: 6px 12px;
+        font-size: 0.8em;
+    }
+}
+
+@media print {
+    .footer {
+        display: none;
+    }
+
+    .citation-item {
+        page-break-inside: avoid;
+    }
+
+    body {
+        line-height: 1.6;
+    }
+}
+
+/* Accessibility */
+a:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+button:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
